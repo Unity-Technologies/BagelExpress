@@ -1,6 +1,6 @@
 Tested against: **Unity 6.7 (6000.7.0b9 pre-release)**
 
-<a href="https://apps.apple.com/app/bagel-express-idle-bakery/id6833707711"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" height="48" alt="Download on the App Store"></a>
+<a href="https://apps.apple.com/app/bagel-express-idle-bakery/id6833707711"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" height="48" align="middle" alt="Download on the App Store"></a> <a href="https://play.google.com/store/apps/details?id=unity.ui.bagelexpress"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="72" align="middle" alt="Get it on Google Play"></a>
 
 # Bagel Express · ベーグル急行
 
@@ -14,7 +14,7 @@ Tested against: **Unity 6.7 (6000.7.0b9 pre-release)**
 
 A Montréal × Tokyo idle bakery tycoon built entirely with **UI Toolkit**, to show what's new in it from Unity 6.4 to 6.7. It has no image or audio assets: the art is USS gradients, shadows and filters, SVG, Painter2D, mesh modifiers and a UI Shader Graph, and every sound is synthesized as it plays.
 
-**Get it for iPhone on the [App Store](https://apps.apple.com/app/bagel-express-idle-bakery/id6833707711)**, or **[play it in your browser on Unity Play](https://play.unity.com/en/games/2273464f-cbc1-4719-a8fd-338bfd0f4451/bagel-express)**. The Web version needs a browser with WebGPU, such as a recent Chrome or Edge, and it has no sound.
+**Get it for iPhone on the [App Store](https://apps.apple.com/app/bagel-express-idle-bakery/id6833707711)**, **for Android on [Google Play](https://play.google.com/store/apps/details?id=unity.ui.bagelexpress)**, or **[play it in your browser on Unity Play](https://play.unity.com/en/games/2273464f-cbc1-4719-a8fd-338bfd0f4451/bagel-express)**. The Web version needs a browser with WebGPU, such as a recent Chrome or Edge, and it has no sound.
 
 ## Requirements
 
@@ -52,3 +52,5 @@ Found a bug, or have a question about the game or how it's made? Open an [issue]
 ## License
 
 Bagel Express is licensed under the Unity Companion License for Unity-dependent projects; see [LICENSE](LICENSE). The bundled fonts (Bangers, Poppins, Noto Sans JP) are under the SIL Open Font License 1.1; see [Third Party Notices.md](Third%20Party%20Notices.md).
+
+Apple and the Apple logo are trademarks of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.
