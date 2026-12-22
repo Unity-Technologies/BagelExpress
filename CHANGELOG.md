@@ -8,8 +8,15 @@
   - In the game: `VersionLabel` on the title screen and next to the Settings title.
   - In the editor: the **Bagel UI** window's toolbar.
   - In the macOS player: its bundle version.
-- **Format:** `MAJOR.MINOR`: MINOR for each demo-ready version, MAJOR for a big rework.
-  Later, patch releases of a finished version will be `MAJOR.MINOR.PATCH`.
+- **Format:** `MAJOR.MINOR.BUILD` since 1.1.0 (it was `MAJOR.MINOR` up to 1.0): MAJOR for a big rework or a move to
+  a new Unity release, MINOR for each finished version, BUILD for each feature or major refactor in development.
+- **Branches:** `master` is the version in development. Each finished version has its own branch, named with the
+  Unity release it's made for: `v1.0-u6.7` is Bagel Express 1.0 for Unity 6.7. The repository opens on the latest
+  finished version.
+
+## 1.1.0 — in development
+
+- **Version 1.1.0:** versions now have a build number, which goes up with each new feature.
 
 ## 1.0 — 2026-12-22
 
