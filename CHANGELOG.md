@@ -11,7 +11,7 @@
 - **Format:** `MAJOR.MINOR`: MINOR for each demo-ready version, MAJOR for a big rework.
   Later, patch releases of a finished version will be `MAJOR.MINOR.PATCH`.
 
-## 1.0 — in development
+## 1.0 — 2026-12-22
 
 - **On Unity Play, with a badge:** the README has a Play it on Unity Play badge next to the App Store and Google Play badges, linking to [the game on Unity Play](https://play.unity.com/en/games/2273464f-cbc1-4719-a8fd-338bfd0f4451/bagel-express) (`Docs/unity-play-badge.svg`: Unity Play's own logo in a box like Apple's badge).
 - **On Google Play:** the README has Google's Get it on Google Play badge next to the App Store's, linking to [the store page](https://play.google.com/store/apps/details?id=unity.ui.bagelexpress) (Google's official badge, linked from Google, not stored in the project); the text under the screenshots mentions it, and the License section ends with Apple's and Google's trademark notices.
