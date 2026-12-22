@@ -1,4 +1,4 @@
-Tested against: **Unity 6.7 (6000.7.0b9 pre-release)**
+Tested against: **Unity 6.7 (6000.7.3f1)**
 
 <a href="https://apps.apple.com/app/bagel-express-idle-bakery/id6833707711"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" height="40" align="middle" alt="Download on the App Store"></a> <a href="https://play.google.com/store/apps/details?id=unity.ui.bagelexpress"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="60" align="middle" alt="Get it on Google Play"></a>
 

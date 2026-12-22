@@ -17,6 +17,8 @@
 - **On the App Store:** the README has a Download on the App Store badge and link (Apple's official badge, linked from Apple, not stored in the project).
 - **The README's title screenshot shows 1.0.**
 - **Phones up to 9:19 fill the screen again**, such as a Galaxy S10, which showed thin dark bars at its sides since the centered column came in: only screens wider than 390×820 (9:18 and 16:9 phones, landscape windows, Unity Play's frame) get the column, now 390×820.
+- **Latest packages:** Pipeline 1.2.0 (the `unity` CLI's package, was 0.9.1-exp.1) and Visual Studio Editor 2.0.31 (was 2.0.29). The other packages are already the latest for Unity 6.7.
+- **Tested against Unity 6000.7.3f1** (was 6000.7.0b9): the README and the project's Unity version. 6000.7.0b9 is still the oldest version it runs on.
 
 ## 0.10 — 2026-11-14
 

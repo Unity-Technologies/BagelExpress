@@ -79,6 +79,7 @@ MonoBehaviour:
       - rid: 854321806034075654
       - rid: 854321806034075656
       - rid: 854321806034075657
+      - rid: 5876975928641847301
     m_RuntimeSettings:
       m_List:
       - rid: 6267120691244433693
@@ -101,6 +102,7 @@ MonoBehaviour:
       - rid: 854321806034075652
       - rid: 854321806034075654
       - rid: 854321806034075656
+      - rid: 5876975928641847301
   m_AssetVersion: 14
   m_ObsoleteDefaultVolumeProfile: {fileID: 0}
   m_RenderingLayerNames:
@@ -232,6 +234,11 @@ MonoBehaviour:
       data:
         m_Version: 0
         m_UberPostShader: {fileID: 4800000, guid: fe4f13c1004a07d4ea1e30bfd0326d9e, type: 3}
+    - rid: 5876975928641847301
+      type: {class: URPLightFalloffSettings, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
+      data:
+        m_Version: 1
+        m_LightFalloffMode: 0
     - rid: 6267120691244433688
       type: {class: RayTracingRenderPipelineResources, ns: UnityEngine.Rendering.UnifiedRayTracing, asm: Unity.UnifiedRayTracing.Runtime}
       data:
