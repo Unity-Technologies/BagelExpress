@@ -17,6 +17,8 @@
 ## 1.1.0 — in development
 
 - **Version 1.1.0:** versions now have a build number, which goes up with each new feature.
+- **`.gitattributes`** also checks out the graphics, multiplayer, Shader Graph and URP settings with LF line endings, as
+  the Editor saves them, so opening the project or building a player no longer shows them as changed on Windows.
 
 ## 1.0 — 2026-12-22
 
